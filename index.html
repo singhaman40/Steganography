@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Advanced Image Steganography</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        header {
+            background: #17202a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #ccd1d1;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .card h2 {
+            margin-top: 0;
+            color: #17202a;
+        }
+
+        label {
+            display: block;
+            margin-top: 18px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccd1d1;
+            border-radius: 7px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 22px;
+            padding: 13px;
+            border: none;
+            border-radius: 7px;
+            background: #17202a;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #273746;
+        }
+
+        .security {
+            text-align: center;
+            margin-top: 30px;
+            color: #566573;
+        }
+
+        @media(max-width: 800px) {
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🔐 Advanced Image Steganography</h1>
+
+    <p>
+        Encryption Based Secure Communication System
+    </p>
+
+</header>
+
+
+<div class="container">
+
+
+    <!-- ENCODE -->
+
+    <div class="card">
+
+        <h2>🔒 Hide Secure Message</h2>
+
+        <form
+            action="/encode"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <label>Select Cover Image</label>
+
+            <input
+                type="file"
+                name="image"
+                accept="image/*"
+                required
+            >
+
+
+            <label>Secret Message</label>
+
+            <textarea
+                name="message"
+                placeholder="Enter your confidential message..."
+                required
+            ></textarea>
+
+
+            <label>Encryption Password</label>
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter secure password"
+                required
+            >
+
+
+            <button type="submit">
+                🔐 Encrypt & Hide Message
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- DECODE -->
+
+    <div class="card">
+
+        <h2>🔓 Extract Secure Message</h2>
+
+        <form
+            action="/decode"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <label>Select Stego Image</label>
+
+            <input
+                type="file"
+                name="image"
+                accept="image/png"
+                required
+            >
+
+
+            <label>Decryption Password</label>
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter password"
+                required
+            >
+
+
+            <button type="submit">
+                🔓 Extract & Decrypt
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<div class="security">
+
+    🛡️ AES-based encryption &nbsp; | &nbsp;
+    🖼️ Image Steganography &nbsp; | &nbsp;
+    🔐 Secure Communication
+
+</div>
+
+
+</body>
+
+</html>
